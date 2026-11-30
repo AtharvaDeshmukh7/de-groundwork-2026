@@ -1,6 +1,6 @@
-# DataExpert.io Intermediate Data Engineering Bootcamp – My Homework
+# Data Engineering Bootcamp
 
-Working through the free [DataExpert.io Data Engineer Handbook](https://github.com/DataExpert-io/data-engineer-handbook) intermediate bootcamp to sharpen my fundamentals.
+Working through the [Data Engineer Handbook](https://github.com/DataExpert-io/data-engineer-handbook) to sharpen my fundamentals.
 
 | Week | Topic | Status |
 |---|---|---|
