@@ -1,4 +1,4 @@
-# Week 2 – Fact Data Modeling
+# Week 2 – Fact Data Modeling.
 
 ## What this week covers
 Fact tables record *events*: things that happened, such as a game played, a page visited, or a claim processed. They are usually the largest tables, so getting them right matters for cost and performance.
