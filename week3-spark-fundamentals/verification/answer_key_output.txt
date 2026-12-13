@@ -1,0 +1,35 @@
+matches: 24,025 | player-match rows: 151,761 | medal rows: 755,229
+
+Q1 top by average kills (any number of games):
+                 avg_kills  games
+player_gamertag                  
+gimpinator14         109.0      1
+I Johann117 I         96.0      1
+BudgetLegendary       83.0      1 
+
+Q1 top by average kills (players with 10+ games):
+                 avg_kills  games
+player_gamertag                  
+Stop Shooting        27.17     23
+War5torm             26.55     11
+Snipive              20.93     14 
+
+Q2 most played playlist:
+playlist_id
+f72e0ef0-7c4a-4307-af78-8e38dac3fdba    9350
+2323b76a-db98-4e03-aa37-e171cfbdd1a4    3244
+892189e9-d712-4bdb-afa7-1ccab43fbed4    2159 
+
+Q3 most played map:
+map_name
+Breakout Arena    8587
+Empire            1489
+Alpine            1461 
+
+Q4 Killing Spree medals by map:
+map_name
+Breakout Arena    6744
+Alpine            5393
+Glacier           3408
+Empire            2238
+Truth             2075

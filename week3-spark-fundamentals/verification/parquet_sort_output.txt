@@ -1,0 +1,6 @@
+order                   sort columns               size KB
+sorted_mapid            mapid                       2421.8
+sorted_playlist_mapid   playlist_id, mapid          2440.7
+unsorted                -                           2450.5
+sorted_match_id         match_id                    2451.1
+sorted_player           player_gamertag             2490.3
