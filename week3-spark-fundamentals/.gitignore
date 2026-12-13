@@ -1,7 +1,0 @@
-# bootcamp data and Docker artefacts are not part of my homework
-data/
-warehouse/
-*.csv
-__pycache__/
-.pytest_cache/
-spark_log.txt
