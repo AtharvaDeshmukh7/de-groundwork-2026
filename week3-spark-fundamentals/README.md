@@ -4,9 +4,6 @@
 Spark splits data into partitions and processes them in parallel. Most Spark performance work comes down to one idea: **move less data across the network (avoid shuffles).**
 
 - **Broadcast join:** a small table is copied to every executor, so the large table never has to shuffle for that join. Automatic broadcasting is turned off (`autoBroadcastJoinThreshold = -1`), so every broadcast in the job is deliberate. `medals` and `maps` are broadcast explicitly.
-- **Bucket join:** the three large match tables are written as **Apache Iceberg** tables bucketed into 16 buckets on `match_id`. Matching buckets line up, so Spark can join them without a shuffle. The job checks the physical plan for an `Exchange` step to confirm it.
-- **sortWithinPartitions:** the same data is written with different sort orders and the output sizes are compared.
-- **Unit testing PySpark:** two SQL queries from Weeks 1–2 are rewritten as PySpark functions and tested with `pytest` and `chispa` on small fake datasets.
 
 **Dataset:** Halo match data – `match_details`, `matches`, `medals_matches_players`, `medals`, `maps`
 
